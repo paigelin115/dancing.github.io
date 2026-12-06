@@ -1,0 +1,9 @@
+mediapipe>=0.10.14
+opencv-python-headless>=4.8
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+tabulate>=0.9
+rtmlib>=0.0.13
+onnxruntime>=1.18
+imageio-ffmpeg>=0.4.9
